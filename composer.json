@@ -21,7 +21,7 @@
   "repositories": [
     {
       "type": "path",
-      "url": "../Php-OdysseyTE",
+      "url": "../../Php-OdysseyTE",
       "options": {
         "symlink": true,
         "versions": {
@@ -31,7 +31,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-GsId",
+      "url": "../../Php-Ender-GsId",
       "options": {
         "symlink": true,
         "versions": {
@@ -41,7 +41,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-HttpSecurity",
+      "url": "../../Php-Ender-HttpSecurity",
       "options": {
         "symlink": true,
         "versions": {
@@ -51,7 +51,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-HttpSession",
+      "url": "../../Php-Ender-HttpSession",
       "options": {
         "symlink": true,
         "versions": {
@@ -61,7 +61,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-OdysseyBridge",
+      "url": "../../Php-Ender-OdysseyBridge",
       "options": {
         "symlink": true,
         "versions": {
@@ -71,7 +71,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-ExceptionBundle",
+      "url": "../../Php-Ender-ExceptionBundle",
       "options": {
         "symlink": true,
         "versions": {
@@ -81,7 +81,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-FrameworkBundle",
+      "url": "../../Php-Ender-FrameworkBundle",
       "options": {
         "symlink": true,
         "versions": {
@@ -91,7 +91,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-WebAppBundle",
+      "url": "../../Php-Ender-WebAppBundle",
       "options": {
         "symlink": true,
         "versions": {
@@ -101,7 +101,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Asset",
+      "url": "../../Php-Ender-Asset",
       "options": {
         "symlink": true,
         "versions": {
@@ -111,7 +111,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Authentication",
+      "url": "../../Php-Ender-Authentication",
       "options": {
         "symlink": true,
         "versions": {
@@ -121,7 +121,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Config",
+      "url": "../../Php-Ender-Config",
       "options": {
         "symlink": true,
         "versions": {
@@ -131,7 +131,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Console",
+      "url": "../../Php-Ender-Console",
       "options": {
         "symlink": true,
         "versions": {
@@ -141,7 +141,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Csrf",
+      "url": "../../Php-Ender-Csrf",
       "options": {
         "symlink": true,
         "versions": {
@@ -151,7 +151,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-DependencyInjection",
+      "url": "../../Php-Ender-DependencyInjection",
       "options": {
         "symlink": true,
         "versions": {
@@ -161,7 +161,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-DotEnv",
+      "url": "../../Php-Ender-DotEnv",
       "options": {
         "symlink": true,
         "versions": {
@@ -171,7 +171,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-EventDispatcher",
+      "url": "../../Php-Ender-EventDispatcher",
       "options": {
         "symlink": true,
         "versions": {
@@ -181,7 +181,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-HttpFoundation",
+      "url": "../../Php-Ender-HttpFoundation",
       "options": {
         "symlink": true,
         "versions": {
@@ -191,7 +191,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-HttpKernel",
+      "url": "../../Php-Ender-HttpKernel",
       "options": {
         "symlink": true,
         "versions": {
@@ -201,7 +201,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Identity",
+      "url": "../../Php-Ender-Identity",
       "options": {
         "symlink": true,
         "versions": {
@@ -211,7 +211,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Messenger",
+      "url": "../../Php-Ender-Messenger",
       "options": {
         "symlink": true,
         "versions": {
@@ -221,7 +221,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Plugins",
+      "url": "../../Php-Ender-Plugins",
       "options": {
         "symlink": true,
         "versions": {
@@ -231,7 +231,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-RateLimiter",
+      "url": "../../Php-Ender-RateLimiter",
       "options": {
         "symlink": true,
         "versions": {
@@ -241,7 +241,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Routing",
+      "url": "../../Php-Ender-Routing",
       "options": {
         "symlink": true,
         "versions": {
@@ -251,7 +251,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Runtime",
+      "url": "../../Php-Ender-Runtime",
       "options": {
         "symlink": true,
         "versions": {
@@ -261,7 +261,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Security",
+      "url": "../../Php-Ender-Security",
       "options": {
         "symlink": true,
         "versions": {
@@ -271,7 +271,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Session",
+      "url": "../../Php-Ender-Session",
       "options": {
         "symlink": true,
         "versions": {
@@ -281,7 +281,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Template",
+      "url": "../../Php-Ender-Template",
       "options": {
         "symlink": true,
         "versions": {
@@ -291,7 +291,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-TextManager",
+      "url": "../../Php-Ender-TextManager",
       "options": {
         "symlink": true,
         "versions": {
@@ -301,7 +301,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Worker",
+      "url": "../../Php-Ender-Worker",
       "options": {
         "symlink": true,
         "versions": {
@@ -311,7 +311,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-IdentityContracts",
+      "url": "../../Php-Ender-IdentityContracts",
       "options": {
         "symlink": true,
         "versions": {
@@ -321,7 +321,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-TranslationContracts",
+      "url": "../../Php-Ender-TranslationContracts",
       "options": {
         "symlink": true,
         "versions": {
@@ -331,7 +331,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Framework",
+      "url": "../../Php-Ender-Framework",
       "options": {
         "symlink": true,
         "versions": {
@@ -341,7 +341,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-WebApp",
+      "url": "../../Php-Ender-WebApp",
       "options": {
         "symlink": true,
         "versions": {
@@ -351,7 +351,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Application",
+      "url": "../../Php-Ender-Application",
       "options": {
         "symlink": true,
         "versions": {

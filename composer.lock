@@ -4,14 +4,14 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "06fe4df3f08550f0d4fbac38a3644953",
+  "content-hash": "f593eac142c9f03259cb9c558a841894",
   "packages": [
     {
       "name": "ender/application",
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Application",
+        "url": "../../Php-Ender-Application",
         "reference": "12978e9d9fbfc9a0e00f75ea9e61acdb6f2a38b7"
       },
       "require": {
@@ -55,7 +55,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Asset",
+        "url": "../../Php-Ender-Asset",
         "reference": "f864288e094d31efa2335e9447153e31a8b1b0ef"
       },
       "require": {
@@ -81,7 +81,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Authentication",
+        "url": "../../Php-Ender-Authentication",
         "reference": "f75959884f265d3f6208afd3eeb099a0f6438593"
       },
       "require": {
@@ -117,7 +117,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Config",
+        "url": "../../Php-Ender-Config",
         "reference": "065c01151f01f2760a2bd1ed16efea9ff9ebccd7"
       },
       "require": {
@@ -153,7 +153,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Console",
+        "url": "../../Php-Ender-Console",
         "reference": "0b3c6b6edc23cda05cbac65a1c920375a5f09fd1"
       },
       "require": {
@@ -186,7 +186,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-DependencyInjection",
+        "url": "../../Php-Ender-DependencyInjection",
         "reference": "a9b950d13d58f3f1155720c2a406dd7aefb4d669"
       },
       "require": {
@@ -218,7 +218,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-DotEnv",
+        "url": "../../Php-Ender-DotEnv",
         "reference": "d9609222dc403a4909879024259deebb2c76eb41"
       },
       "require": {
@@ -250,7 +250,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-EventDispatcher",
+        "url": "../../Php-Ender-EventDispatcher",
         "reference": "5b8c7617527b65f24db7b1fd564658632277dfe1"
       },
       "require": {
@@ -282,7 +282,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-ExceptionBundle",
+        "url": "../../Php-Ender-ExceptionBundle",
         "reference": "79442d7fd57b016709c2164d0abb5f54684fb6c0"
       },
       "require": {
@@ -316,7 +316,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Framework",
+        "url": "../../Php-Ender-Framework",
         "reference": "6814d3d852a13fbe1f8e1b161feeb9b857cb68ca"
       },
       "require": {
@@ -361,7 +361,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-FrameworkBundle",
+        "url": "../../Php-Ender-FrameworkBundle",
         "reference": "86752e86bfc6bfe9d180a0af97c6c78d3d5af95e"
       },
       "require": {
@@ -407,7 +407,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-HttpFoundation",
+        "url": "../../Php-Ender-HttpFoundation",
         "reference": "6248bd2c5e08fdab2587f193061d083d235ecefc"
       },
       "require": {
@@ -439,7 +439,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-HttpKernel",
+        "url": "../../Php-Ender-HttpKernel",
         "reference": "67d825c9cbab376c637a49f3c585acd2268e1167"
       },
       "require": {
@@ -475,7 +475,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-HttpSecurity",
+        "url": "../../Php-Ender-HttpSecurity",
         "reference": "cafc4dfcca65b4bd6425db43dd4a699f3d48918d"
       },
       "require": {
@@ -514,7 +514,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-HttpSession",
+        "url": "../../Php-Ender-HttpSession",
         "reference": "398fffba9730bc832fe3ae62b2f3c59c1b31e1b0"
       },
       "require": {
@@ -550,7 +550,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Identity",
+        "url": "../../Php-Ender-Identity",
         "reference": "eae4c8c4037fd0746435df147bf1ffb0e1294892"
       },
       "require": {
@@ -583,7 +583,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-IdentityContracts",
+        "url": "../../Php-Ender-IdentityContracts",
         "reference": "33fd5c43dcb9b0921869c32b2dcccc245f1d8bd3"
       },
       "require": {
@@ -615,7 +615,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-GsId",
+        "url": "../../Php-Ender-GsId",
         "reference": "97409058801b3504980aef24e6a537796f65db8e"
       },
       "require": {
@@ -649,7 +649,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Messenger",
+        "url": "../../Php-Ender-Messenger",
         "reference": "f203c6faf8abda76e9e39fbdb376b489cf238e03"
       },
       "require": {
@@ -682,7 +682,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-OdysseyBridge",
+        "url": "../../Php-Ender-OdysseyBridge",
         "reference": "d8ba8911631015141bbbde152ea7410fda3b37d7"
       },
       "require": {
@@ -710,7 +710,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Plugins",
+        "url": "../../Php-Ender-Plugins",
         "reference": "b3fbe68cd49b80aa5b4b1568f86021608bd11acc"
       },
       "require": {
@@ -744,7 +744,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-RateLimiter",
+        "url": "../../Php-Ender-RateLimiter",
         "reference": "9b2b08f170b46c30536dfce6a8fe9b0468eea8ad"
       },
       "require": {
@@ -776,7 +776,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Routing",
+        "url": "../../Php-Ender-Routing",
         "reference": "63bff204377b3879a96f2e3fbf52d4878e7fd537"
       },
       "require": {
@@ -809,7 +809,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Runtime",
+        "url": "../../Php-Ender-Runtime",
         "reference": "2b669037c051a9e78819887a7640d5692f536145"
       },
       "require": {
@@ -843,7 +843,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Security",
+        "url": "../../Php-Ender-Security",
         "reference": "1681e9327eb566cc03cb57015e91bdc23f7a4e16"
       },
       "require": {
@@ -877,7 +877,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Csrf",
+        "url": "../../Php-Ender-Csrf",
         "reference": "c89aff3673d3dfa564954070571d9b74bf9342c3"
       },
       "require": {
@@ -910,7 +910,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Session",
+        "url": "../../Php-Ender-Session",
         "reference": "df40e74137f2a5f05f13eb7bf1cbd659bfdd3723"
       },
       "require": {
@@ -943,7 +943,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Template",
+        "url": "../../Php-Ender-Template",
         "reference": "348bab831f4ae109a9a6d6dfb1aeb7b319b154e6"
       },
       "require": {
@@ -969,7 +969,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-TextManager",
+        "url": "../../Php-Ender-TextManager",
         "reference": "566521a0251a14acabfcb96c022335060033675c"
       },
       "require": {
@@ -1005,7 +1005,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-WebApp",
+        "url": "../../Php-Ender-WebApp",
         "reference": "191c67ed86fe172c5c5051c28a689e4390ae2413"
       },
       "require": {
@@ -1030,7 +1030,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-WebAppBundle",
+        "url": "../../Php-Ender-WebAppBundle",
         "reference": "917d28a689a8ece7ccc5c126c705b307d0962699"
       },
       "require": {
@@ -1064,7 +1064,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Worker",
+        "url": "../../Php-Ender-Worker",
         "reference": "5d563cfdf4b4183f72956dc52e6ff18550fdfb28"
       },
       "require": {
@@ -1147,7 +1147,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-OdysseyTE",
+        "url": "../../Php-OdysseyTE",
         "reference": "55197ce2ac18131677c495c8831eb5f6b7576225"
       },
       "require": {
@@ -1181,7 +1181,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-TranslationContracts",
+        "url": "../../Php-Ender-TranslationContracts",
         "reference": "0ca37d0ae820bbfe98eefdb92d215fa0b7d8f395"
       },
       "require": {
