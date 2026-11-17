@@ -1,0 +1,45 @@
+{
+    "schema": 1,
+    "parameters": {
+        "framework": {
+            "name": "Ender — démonstration web",
+            "locale": "fr",
+            "locales": [
+                "fr",
+                "en"
+            ]
+        },
+        "odyssey": {
+            "cache": false
+        }
+    },
+    "modules": [],
+    "services": {
+        "App\\Service\\HomeContent": {
+            "class": "App\\Service\\HomeContent",
+            "arguments": []
+        },
+        "App\\Controller\\HomeController": {
+            "class": "App\\Controller\\HomeController",
+            "arguments": [
+                {
+                    "service": "GalacticShrine\\Ender\\WebAppBundle\\WebApplication"
+                },
+                {
+                    "service": "App\\Service\\HomeContent"
+                }
+            ]
+        }
+    },
+    "commands": [],
+    "routes": {
+        "home": {
+            "path": "/",
+            "controller": [
+                "App\\Controller\\HomeController",
+                "Index"
+            ]
+        }
+    },
+    "environments": []
+}

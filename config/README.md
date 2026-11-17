@@ -1,0 +1,1 @@
+Configuration active : stockage choisi par ENDER_CONFIG_BACKEND dans .env. Paramètres, modules, services, commandes et routes sont dans un document versionné. Aucun fichier PHP de ce dossier n'est lu au démarrage. Le fichier resources/configuration.initial.json sert uniquement à l'import explicite avec config:init ; il n'est jamais un repli automatique.

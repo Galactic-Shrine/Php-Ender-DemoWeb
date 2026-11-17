@@ -1,33 +1,49 @@
-# Ender — démonstration web
+# Ender — démonstration web — alpha.16
 
-Application autonome **ender/demo-web**, profil **web**. Ses dépendances, son espace de noms App et ses données lui appartiennent.
+Application autonome ender/demo-web, profil web. **Configuration active dans json** : paramètres, modules, services, commandes et routes. Chaque projet garde ses dépendances, ses sources et ses données.
 
 ## Démarrage
 
-Depuis ce dossier :
+Depuis ce dossier, installer les dépendances :
 
     composer install
-    php bin/console about
-    composer test
 
-Pour servir l'application :
+Préparer les coordonnées minimales du stockage dans .env/.env.local ou dans le processus. Dans un nouvel export, initialiser explicitement :
+
+    php bin/console config:init --file=resources/configuration.initial.json --execute
+    php bin/console config:status
+    php bin/console about
+
+La copie de développement présente sur cette machine est déjà initialisée. config:init refuse d'écraser une configuration existante.
+
+Le fichier resources/configuration.initial.json sert uniquement au premier import. Il ne sera jamais relu au démarrage et peut être retiré après installation. Aucun fichier PHP du dossier config ne fournit de réglages au noyau.
+
+## Modifier la configuration
+
+    php bin/console config:status
+    php bin/console config:export --file=var/configuration-edit.json
+
+Après édition du document, utiliser la révision affichée, par exemple :
+
+    php bin/console config:import --file=var/configuration-edit.json --expected-revision=1 --execute
+
+Une révision périmée est refusée. L'export est privé et peut contenir les paramètres de connexion applicatifs ; il refuse un fichier de destination existant.
+
+Les quatre backends MySQL, SQLite, JSON et YAML sont disponibles. Le backend SQL requiert ender/doctrine-dbal et son extension PDO ; YAML requiert ext-yaml. Pour changer de stockage, exporter le document, changer les coordonnées de démarrage puis l'initialiser dans la destination. La source reste conservée.
+
+## Serveur local
 
     php bin/console assets:install
     php -S 127.0.0.1:8080 -t public
 
-## Organisation
+## Vérification et organisation
 
-- public/index.php : entrée HTTP lorsque le profil en dispose.
-- bin/console : entrée CLI commune.
-- src/Kernel.php : noyau propre à l'application.
-- config/packages/ : paramètres ; config/services.php : services ; config/routes.php et config/routes/ : routes pour les profils HTTP.
-- config/bundles.php : modules Ender explicitement activés par environnement.
-- src/Controller, Service, Repository, Entity et Command : responsabilités séparées, selon les besoins du profil.
-- templates et translations : vues Odyssey et catalogues JSON pour les applications web.
-- assets : sources ; public/assets : copie installée avec assets:install.
-- var/cache et var/log : données d'exécution ; var/storage : données persistantes à conserver.
-- tests/smoke.php : vérifications propres au projet, sans dépendance au projet QualityAssurance.
+    composer test
 
-La configuration PHP est active par défaut. Un fichier packages, services ou routes peut être remplacé par son équivalent .yaml/.yml avec ext-yaml ; ne pas conserver deux formats pour le même nom. Les services YAML utilisent une déclaration class/arguments explicite. Il ne s'agit pas de la syntaxe complète de Symfony DI et aucun autowiring implicite n'est activé.
+tests/smoke.php utilise une configuration JSON temporaire et son propre autoload. Il ne modifie pas les réglages persistés de l'application.
 
-[Architecture et configuration](../../Php-Ender-Documentation/APPLICATIONS.md). Les versions des dépendances sont conservées dans composer.lock. Les dépôts path locaux ne ciblent que les composants requis.
+Les profils SQL ont aussi tests/database.php : configuration SQL isolée, migrations, ORM, GsId, rendu et descente. Pour MySQL, fournir ENDER_TEST_APP_DATABASE avec un schéma dédié ender_test_*.
+
+src contient le code ; les fabriques éventuelles sont dans src/Factory. public est la seule racine web. Les templates, traductions et assets restent des ressources. var/config et var/storage contiennent des données persistantes ; var/cache est régénérable.
+
+[Contrat complet de configuration](../../Php-Ender-Documentation/APPLICATIONS.md) · [Validation alpha.16](../../Php-Ender-Documentation/VALIDATION-ALPHA16.md).

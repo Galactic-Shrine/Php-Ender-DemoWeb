@@ -358,18 +358,39 @@
           "ender/application": "0.1.0"
         }
       }
+    },
+    {
+      "type": "path",
+      "url": "../../Php-Ender-StorageConfig",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/storage-config": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../../Php-Ender-Storage",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/storage": "0.1.0"
+        }
+      }
     }
   ],
   "extra": {
     "ender": {
       "profile": "web",
       "storage": "none",
-      "configuration": "php",
+      "configuration": "json",
       "yaml": "optional"
     }
   },
   "scripts": {
     "test": "@php tests/smoke.php",
-    "assets": "@php bin/console assets:install"
+    "assets": "@php bin/console assets:install",
+    "config:init": "@php bin/console config:init --file=resources/configuration.initial.json --execute"
   }
 }

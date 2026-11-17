@@ -7,6 +7,25 @@ use GalacticShrine\Ender\Console\Output\BufferedOutput;
 use GalacticShrine\Ender\HttpFoundation\Request;
 
 $Root = dirname(__DIR__);
+
+// Each smoke process uses an isolated JSON configuration, never the application's saved settings.
+$_SERVER['APP_ENV'] = 'test';
+$_SERVER['ENDER_CONFIG_BACKEND'] = 'json';
+$_SERVER['ENDER_CONFIG_PATH'] = sys_get_temp_dir() . '/ender-smoke-config-' . bin2hex(random_bytes(8));
+$_SERVER['ENDER_CONFIG_KEY'] = 'smoke';
+mkdir($_SERVER['ENDER_CONFIG_PATH'], 0700);
+$ConfigurationDirectory = $_SERVER['ENDER_CONFIG_PATH'];
+register_shutdown_function(static function () use ($ConfigurationDirectory): void {
+    foreach (glob($ConfigurationDirectory . '/*') ?: [] as $File) { unlink($File); }
+    rmdir($ConfigurationDirectory);
+});
+$Initial = json_decode(file_get_contents($Root . '/resources/configuration.initial.json'), true, flags: JSON_THROW_ON_ERROR);
+if (($Initial['parameters']['doctrine']['connection'] ?? null) === '%bootstrap.connection%') {
+    // Smoke only checks boot/commands for SQL profiles; database.php covers the selected SQL store and ORM.
+    $Initial['parameters']['doctrine']['connection'] = ['driver' => 'pdo_sqlite', 'memory' => true];
+}
+\GalacticShrine\Ender\Application\ConfigurationDocument::Validate($Initial);
+(new \GalacticShrine\Ender\Storage\JsonStore($ConfigurationDirectory))->Save('smoke', 0, $Initial);
 $Manifest = json_decode(file_get_contents($Root . '/composer.json'), true, flags: JSON_THROW_ON_ERROR);
 $Profile = $Manifest['extra']['ender'];
 $Check = static function (bool $Condition, string $Message): void {
