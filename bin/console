@@ -1,0 +1,9 @@
+#!/usr/bin/env php
+<?php
+declare(strict_types=1);
+require dirname(__DIR__) . '/vendor/autoload.php';
+
+use App\Kernel;
+use GalacticShrine\Ender\Console\Output\StreamOutput;
+
+exit((new Kernel(dirname(__DIR__)))->Console(array_slice($argv, 1), new StreamOutput(STDOUT, STDERR)));

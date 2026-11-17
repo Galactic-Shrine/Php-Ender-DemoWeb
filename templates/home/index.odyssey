@@ -1,0 +1,37 @@
+{% extends "base.odyssey" %}
+{% block title %}Ender - {{ parent() }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="eyebrow"><span class="status-dot"></span> GALACTIC-SHRINE / 0.1.0-alpha.15</div>
+  <h1>{{ 'demo.hero_title' | trans }} <span class="gradient-text">{{ 'demo.hero_accent' | trans }}</span></h1>
+  <p class="hero-lead">{{ 'demo.hero_description' | trans }}</p>
+  <div class="hero-actions">
+    <a class="button-primary" href="#features">{{ 'demo.explore' | trans }} <span aria-hidden="true">&rarr;</span></a>
+    <a class="button-secondary" href="#architecture">{{ 'demo.architecture' | trans }}</a>
+  </div>
+  <div class="status-line"><span class="live-indicator"></span> Odyssey TE <strong>{{ 'demo.default' | trans }}</strong><span class="separator"></span>PHP 8.4+</div>
+</section>
+<section class="section" id="features">
+  <div class="section-head"><div><div class="section-kicker">01 / COMPONENTS</div>
+  <h2>{{ 'demo.features_title' | trans }}</h2><p>{{ 'demo.features_description' | trans }}</p></div></div>
+  <div class="feature-grid">
+    {% for card in features %}{% component "components/feature.odyssey" with card %}{% endfor %}
+  </div>
+</section>
+<section class="section architecture" id="architecture">
+  <div class="architecture-copy"><div class="section-kicker">02 / ARCHITECTURE</div>
+    <h2>{{ 'demo.architecture_title' | trans }}</h2>
+    <p>{{ 'demo.architecture_description' | trans }}</p>
+    <div class="tech-tags"><span>PHP 8.4+</span><span>PSR-4</span><span>GsId</span><span>PHPUnit 13</span></div>
+  </div>
+  <div class="code-window" aria-label="Template example">
+    <div class="window-heading"><div class="window-dots"><i></i><i></i><i></i></div><span>home.odyssey</span></div>
+    <pre><code><span class="code-purple">&#123;% block content %&#125;</span>
+  <span class="code-muted">&lt;h1&gt;</span><span class="code-green">{{ 'demo.code_greeting' | trans }}</span><span class="code-muted">&lt;/h1&gt;</span>
+  <span class="code-purple">&#123;% for card in features %&#125;</span>
+    <span class="code-green">{{ 'demo.code_card' | trans }}</span>
+  <span class="code-purple">&#123;% endfor %&#125;</span>
+<span class="code-purple">&#123;% endblock %&#125;</span></code></pre>
+  </div>
+</section>
+{% endblock %}

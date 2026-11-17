@@ -1,0 +1,53 @@
+<?php
+declare(strict_types=1);
+require dirname(__DIR__) . '/vendor/autoload.php';
+
+use App\Kernel;
+use GalacticShrine\Ender\Console\Output\BufferedOutput;
+use GalacticShrine\Ender\HttpFoundation\Request;
+
+$Root = dirname(__DIR__);
+$Manifest = json_decode(file_get_contents($Root . '/composer.json'), true, flags: JSON_THROW_ON_ERROR);
+$Profile = $Manifest['extra']['ender'];
+$Check = static function (bool $Condition, string $Message): void {
+    if (!$Condition) { throw new RuntimeException($Message); }
+};
+$Output = new BufferedOutput();
+$Check((new Kernel($Root))->Console(['about'], $Output) === 0, 'about failed');
+$Check($Output->GetStdout() !== '', 'about returned no identity');
+
+if ($Profile['profile'] === 'cli') {
+    $Command = is_file($Root . '/src/Command/DemoCommand.php') ? 'demo:run' : 'hello';
+    $Output = new BufferedOutput();
+    $Check((new Kernel($Root))->Console([$Command], $Output) === 0, 'CLI scenario failed');
+    $Check($Output->GetStdout() !== '', 'CLI scenario produced no output');
+} elseif ($Profile['storage'] === 'none') {
+    if (is_file($Root . '/src/Controller/ProfileController.php')) {
+        $Get = (new Kernel($Root))->Handle(new Request('GET', '/profile'));
+        $Check($Get->StatusCode === 200 && count($Get->Cookies) === 1, 'Profile form/session failed');
+        preg_match('/name="_csrf_token" value="([^"]+)"/', $Get->Content, $Match);
+        $Cookie = $Get->Cookies[0]->Name . '=' . $Get->Cookies[0]->Value;
+        $Check(isset($Match[1]), 'CSRF token missing');
+        $Post = new Request('POST', '/profile', ['cookie' => $Cookie, 'content-type' => 'application/x-www-form-urlencoded'],
+            http_build_query(['_csrf_token' => $Match[1]]));
+        $Check((new Kernel($Root))->Handle($Post)->StatusCode === 200, 'Valid CSRF submission failed');
+        $Check((new Kernel($Root))->Handle($Post)->StatusCode === 403, 'Reused CSRF token accepted');
+    } elseif ($Profile['profile'] === 'api') {
+        $Response = (new Kernel($Root))->Handle(new Request('GET', '/api/hello/Luna'));
+        $Check($Response->StatusCode === 200 && str_contains($Response->Content, 'Hello Luna'), 'API routing failed');
+        $Health = (new Kernel($Root))->Handle(new Request('GET', '/health/live'));
+        $Check($Health->StatusCode === 200, 'Health route failed');
+        if (is_file($Root . '/src/EventSubscriber/RuntimeHeaderMiddleware.php')) {
+            $Check($Health->Header('x-ender-runtime') === 'http', 'Middleware header missing');
+        }
+    } else {
+        foreach (['fr', 'en'] as $Locale) {
+            $Response = (new Kernel($Root))->Handle(new Request('GET', '/', Query: ['lang' => $Locale]));
+            $Check($Response->StatusCode === 200, 'Web homepage failed for ' . $Locale);
+            $Check(str_contains($Response->Content, '<html lang="' . $Locale . '">'), 'Incorrect page locale');
+            $Check(str_contains($Response->Content, '/assets/styles/ender.css'), 'Asset URL missing');
+        }
+    }
+    $Check((new Kernel($Root))->Handle(new Request('GET', '/missing-route'))->StatusCode === 404, 'Missing route is not 404');
+}
+echo $Manifest['name'] . ": application checks passed.\n";

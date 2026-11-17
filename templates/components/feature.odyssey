@@ -1,0 +1,5 @@
+<article class="feature-card">
+  <div class="feature-top"><span class="feature-icon">{{ icon }}</span><span class="feature-num">{{ number }}</span></div>
+  <h3>{{ title | trans }}</h3>
+  <p>{{ description | trans }}</p>
+</article>
