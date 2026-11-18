@@ -13,7 +13,11 @@
             "cache": false
         }
     },
-    "modules": [],
+    "modules": {
+        "GalacticShrine\\Ender\\DevTool\\DevToolModule": {
+            "dev": true
+        }
+    },
     "services": {
         "App\\Service\\HomeContent": {
             "class": "App\\Service\\HomeContent",
@@ -41,5 +45,55 @@
             ]
         }
     },
-    "environments": []
+    "environments": {
+        "dev": {
+            "parameters": {
+                "devtool": {
+                    "enabled": true,
+                    "toolbar": true,
+                    "path": "/_devtool",
+                    "max_profiles": 20,
+                    "lifetime": 86400
+                }
+            }
+        }
+    },
+    "recipes": {
+        "ender/devtool": {
+            "version": "0.1.0",
+            "channel": "official",
+            "checksum": "bb0ab38946aa019f5fdc2aea4099c3fc8aa3e0dd85ca3923fed625e920831582",
+            "configuration": [
+                {
+                    "path": [
+                        "modules",
+                        "GalacticShrine\\Ender\\DevTool\\DevToolModule"
+                    ],
+                    "mode": "add",
+                    "value": {
+                        "dev": true
+                    },
+                    "owned": true
+                },
+                {
+                    "path": [
+                        "environments",
+                        "dev",
+                        "parameters",
+                        "devtool"
+                    ],
+                    "mode": "add",
+                    "value": {
+                        "enabled": true,
+                        "toolbar": true,
+                        "path": "/_devtool",
+                        "max_profiles": 20,
+                        "lifetime": 86400
+                    },
+                    "owned": true
+                }
+            ],
+            "files": []
+        }
+    }
 }

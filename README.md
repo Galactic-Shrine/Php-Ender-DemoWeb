@@ -47,3 +47,9 @@ Les profils SQL ont aussi tests/database.php : configuration SQL isolée, migrat
 src contient le code ; les fabriques éventuelles sont dans src/Factory. public est la seule racine web. Les templates, traductions et assets restent des ressources. var/config et var/storage contiennent des données persistantes ; var/cache est régénérable.
 
 [Contrat complet de configuration](../../Php-Ender-Documentation/APPLICATIONS.md) · [Validation alpha.16](../../Php-Ender-Documentation/VALIDATION-ALPHA16.md).
+
+## Recettes et développement
+
+Le moteur ender/recipes est installé parmi les dépendances de développement. Utiliser recipes:list, recipes:plan, recipes:apply et recipes:remove ; voir [le guide](../../Php-Ender-Documentation/RECIPES.md).
+
+DevTool est activé pour le développement local. Son interface et sa barre utilisent **OdysseyTE**. L'historique est accessible à /_devtool sur le serveur de cette application. [Fonctions et limites](../../Php-Ender-Documentation/DEVTOOL.md).

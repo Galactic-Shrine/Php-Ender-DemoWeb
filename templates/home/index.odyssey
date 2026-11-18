@@ -2,7 +2,7 @@
 {% block title %}Ender - {{ parent() }}{% endblock %}
 {% block content %}
 <section class="hero">
-  <div class="eyebrow"><span class="status-dot"></span> GALACTIC-SHRINE / 0.1.0-alpha.16</div>
+  <div class="eyebrow"><span class="status-dot"></span> GALACTIC-SHRINE / 0.1.0-alpha.17</div>
   <h1>{{ 'demo.hero_title' | trans }} <span class="gradient-text">{{ 'demo.hero_accent' | trans }}</span></h1>
   <p class="hero-lead">{{ 'demo.hero_description' | trans }}</p>
   <div class="hero-actions">
