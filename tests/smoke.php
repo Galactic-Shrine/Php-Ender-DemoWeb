@@ -16,7 +16,9 @@ $_SERVER['ENDER_CONFIG_KEY'] = 'smoke';
 mkdir($_SERVER['ENDER_CONFIG_PATH'], 0700);
 $ConfigurationDirectory = $_SERVER['ENDER_CONFIG_PATH'];
 register_shutdown_function(static function () use ($ConfigurationDirectory): void {
-    foreach (glob($ConfigurationDirectory . '/*') ?: [] as $File) { unlink($File); }
+    foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($ConfigurationDirectory, FilesystemIterator::SKIP_DOTS), RecursiveIteratorIterator::CHILD_FIRST) as $File) {
+        $File->isDir() ? rmdir($File->getPathname()) : unlink($File->getPathname());
+    }
     rmdir($ConfigurationDirectory);
 });
 $Initial = json_decode(file_get_contents($Root . '/resources/configuration.initial.json'), true, flags: JSON_THROW_ON_ERROR);
@@ -24,6 +26,7 @@ if (($Initial['parameters']['doctrine']['connection'] ?? null) === '%bootstrap.c
     // Smoke only checks boot/commands for SQL profiles; database.php covers the selected SQL store and ORM.
     $Initial['parameters']['doctrine']['connection'] = ['driver' => 'pdo_sqlite', 'memory' => true];
 }
+$Initial['parameters']['controller_demo']['session_path'] = $ConfigurationDirectory . '/sessions';
 \GalacticShrine\Ender\Application\ConfigurationDocument::Validate($Initial);
 (new \GalacticShrine\Ender\Storage\JsonStore($ConfigurationDirectory))->Save('smoke', 0, $Initial);
 $Manifest = json_decode(file_get_contents($Root . '/composer.json'), true, flags: JSON_THROW_ON_ERROR);
@@ -70,3 +73,21 @@ if ($Profile['profile'] === 'cli') {
     $Check((new Kernel($Root))->Handle(new Request('GET', '/missing-route'))->StatusCode === 404, 'Missing route is not 404');
 }
 echo $Manifest['name'] . ": application checks passed.\n";
+
+$Form = (new Kernel($Root))->Handle(new Request('GET', '/controllers'));
+$Check($Form->StatusCode === 200 && count($Form->Cookies) === 1, 'Controller demo form/session failed');
+preg_match('/name="_csrf_token" value="([^"]+)"/', $Form->Content, $Token);
+$Check(isset($Token[1]), 'Controller demo token missing');
+$Cookie = $Form->Cookies[0]->Name . '=' . $Form->Cookies[0]->Value;
+$Post = new Request('POST', '/controllers/flash', ['cookie' => $Cookie, 'content-type' => 'application/x-www-form-urlencoded'], http_build_query(['_csrf_token' => $Token[1]]));
+$Saved = (new Kernel($Root))->Handle($Post);
+$Check($Saved->StatusCode === 303 && $Saved->Header('location') === '/controllers', 'Named redirect failed');
+$Check((new Kernel($Root))->Handle($Post)->StatusCode === 403, 'Reused controller CSRF token accepted');
+$Page = (new Kernel($Root))->Handle(new Request('GET', '/controllers', ['cookie' => $Cookie]));
+$Check(str_contains($Page->Content, 'Le message flash a survécu'), 'Flash did not survive redirect');
+$Check($Page->Header('cache-control') === 'private, no-store', 'Flash response must not be shared by caches');
+$Reload = (new Kernel($Root))->Handle(new Request('GET', '/controllers', ['cookie' => $Cookie]));
+$Check(!str_contains($Reload->Content, 'Le message flash a survécu'), 'Flash displayed twice');
+$Json = (new Kernel($Root))->Handle(new Request('GET', '/controllers/json'));
+$Check($Json->StatusCode === 200 && json_decode($Json->Content, true)['controller'] === 'AbstractController', 'Controller JSON response failed');
+echo "ender/demo-web: AbstractController render, CSRF, POST/redirect/GET, flash consumption and JSON passed.\n";

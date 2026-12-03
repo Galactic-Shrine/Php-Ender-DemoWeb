@@ -7,10 +7,16 @@
             "locales": [
                 "fr",
                 "en"
+            ],
+            "middlewares": [
+                "GalacticShrine\\Ender\\Bridge\\HttpSession\\SessionMiddleware"
             ]
         },
         "odyssey": {
             "cache": false
+        },
+        "controller_demo": {
+            "session_path": "%project_dir%/var/storage/controller-sessions"
         }
     },
     "modules": {
@@ -27,12 +33,39 @@
             "class": "App\\Controller\\HomeController",
             "arguments": [
                 {
-                    "service": "GalacticShrine\\Ender\\WebAppBundle\\WebApplication"
-                },
-                {
                     "service": "App\\Service\\HomeContent"
                 }
             ]
+        },
+        "GalacticShrine\\Ender\\Session\\Storage\\FileSessionStorage": {
+            "class": "GalacticShrine\\Ender\\Session\\Storage\\FileSessionStorage",
+            "arguments": [
+                {
+                    "parameter": "controller_demo.session_path"
+                }
+            ]
+        },
+        "GalacticShrine\\Ender\\Session\\SessionManager": {
+            "class": "GalacticShrine\\Ender\\Session\\SessionManager",
+            "arguments": [
+                {
+                    "service": "GalacticShrine\\Ender\\Session\\Storage\\FileSessionStorage"
+                }
+            ]
+        },
+        "GalacticShrine\\Ender\\Bridge\\HttpSession\\SessionMiddleware": {
+            "class": "GalacticShrine\\Ender\\Bridge\\HttpSession\\SessionMiddleware",
+            "arguments": [
+                {
+                    "service": "GalacticShrine\\Ender\\Session\\SessionManager"
+                },
+                "ender_controller_demo",
+                false
+            ]
+        },
+        "App\\Controller\\ControllerDemoController": {
+            "class": "App\\Controller\\ControllerDemoController",
+            "arguments": []
         }
     },
     "commands": [],
@@ -42,6 +75,36 @@
             "controller": [
                 "App\\Controller\\HomeController",
                 "Index"
+            ]
+        },
+        "controllers": {
+            "path": "/controllers",
+            "methods": [
+                "GET"
+            ],
+            "controller": [
+                "App\\Controller\\ControllerDemoController",
+                "Index"
+            ]
+        },
+        "controllers_flash": {
+            "path": "/controllers/flash",
+            "methods": [
+                "POST"
+            ],
+            "controller": [
+                "App\\Controller\\ControllerDemoController",
+                "Flash"
+            ]
+        },
+        "controllers_json": {
+            "path": "/controllers/json",
+            "methods": [
+                "GET"
+            ],
+            "controller": [
+                "App\\Controller\\ControllerDemoController",
+                "Data"
             ]
         }
     },

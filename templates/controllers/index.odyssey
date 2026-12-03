@@ -1,0 +1,16 @@
+{% extends "base.odyssey" %}
+{% block title %}Contrôleurs · Ender{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="eyebrow">ENDER / FRAMEWORKBUNDLE</div>
+  <h1>Des contrôleurs <span class="gradient-text">plus simples.</span></h1>
+  <p class="hero-lead">Cette page est rendue avec OdysseyTE par AbstractController. Envoyez le formulaire pour tester un message flash et une redirection vers une route nommée.</p>
+  {% if messages %}{% for message in messages %}<p role="status" class="hero-lead">{{ message }}</p>{% endfor %}{% endif %}
+  <form method="post" action="{{ submit_url }}" class="hero-actions">
+    <input type="hidden" name="_csrf_token" value="{{ token }}">
+    <button class="button-primary" type="submit">Tester le message flash →</button>
+    <a class="button-secondary" href="{{ json_url }}">Voir la réponse JSON</a>
+  </form>
+  <p class="status-line">Après l’envoi, actualisez la page : le message a été consommé.</p>
+</section>
+{% endblock %}

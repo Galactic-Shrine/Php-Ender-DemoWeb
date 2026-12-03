@@ -4,7 +4,7 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "c4ca2ac3c65e0ac04d4440cac9c6b36a",
+  "content-hash": "e6632e2ee5f0a2bbcdc4594d4274274c",
   "packages": [
     {
       "name": "ender/application",
@@ -12,7 +12,7 @@
       "dist": {
         "type": "path",
         "url": "../../Php-Ender-Application",
-        "reference": "f29cfeb5ac1d37f712de6025e42a488c35b61324"
+        "reference": "e633ff1df8d77fbaa4f7b0d0b53a80dd22952041"
       },
       "require": {
         "ender/console": "^0.1",
@@ -29,6 +29,7 @@
       "suggest": {
         "ender/devtool": "Development-only HTTP toolbar and profiler",
         "ender/doctrine-dbal": "Required for SQLite/MySQL configuration storage",
+        "ender/framework-bundle": "AbstractController helpers, automatically scoped by RouteLoader",
         "ender/http-kernel": "Required for API applications and RouteLoader",
         "ender/recipes": "Declarative package configuration recipes",
         "ender/webapp": "Required for WebKernel",
@@ -366,21 +367,25 @@
       "dist": {
         "type": "path",
         "url": "../../Php-Ender-FrameworkBundle",
-        "reference": "86752e86bfc6bfe9d180a0af97c6c78d3d5af95e"
+        "reference": "d3d95249a9ebc911b06618f4ffe12e663815d52b"
       },
       "require": {
         "ender/authentication": "^0.1",
         "ender/config": "^0.1",
+        "ender/dependency-injection": "^0.1",
         "ender/event-dispatcher": "^0.1",
+        "ender/http-foundation": "^0.1",
         "ender/identity": "^0.1",
         "ender/identity-gsid": "^0.1",
         "ender/messenger": "^0.1",
         "ender/plugins": "^0.1",
         "ender/rate-limiter": "^0.1",
+        "ender/routing": "^0.1",
         "ender/runtime": "^0.1",
         "ender/security": "^0.1",
         "ender/security-csrf": "^0.1",
         "ender/session": "^0.1",
+        "ender/template": "^0.1",
         "ender/text-manager": "^0.1",
         "ender/worker": "^0.1",
         "php": "^8.4"
@@ -400,7 +405,7 @@
           "email": "kizuna@galactic-shrine.com"
         }
       ],
-      "description": "Standard dependency-injection wiring for an Ender application using GsId and TextManager.",
+      "description": "Ender standard wiring and HTTP AbstractController helpers with optional template rendering.",
       "transport-options": {
         "symlink": true,
         "relative": true
