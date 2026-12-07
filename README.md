@@ -53,3 +53,9 @@ src contient le code ; les fabriques éventuelles sont dans src/Factory. public 
 Le moteur ender/recipes est installé parmi les dépendances de développement. Utiliser recipes:list, recipes:plan, recipes:apply et recipes:remove ; voir [le guide](../../Php-Ender-Documentation/RECIPES.md).
 
 DevTool est activé pour le développement local. Son interface et sa barre utilisent **OdysseyTE**. L'historique est accessible à /_devtool sur le serveur de cette application. [Fonctions et limites](../../Php-Ender-Documentation/DEVTOOL.md).
+
+## Contrôleurs
+
+Cette application utilise AbstractController de FrameworkBundle. Render passe par OdysseyTE ; les services métier restent injectés par le constructeur. Les définitions correspondantes restent dans le stockage de configuration choisi.
+
+La page [Contrôleurs](http://127.0.0.1:8080/controllers) teste Render, GenerateUrl, AddFlash, RedirectToRoute, GetFlashes, Json et le CSRF. Son formulaire effectue un POST suivi d'une redirection 303 ; le message est affiché une fois. Les sessions de cette démonstration sont des fichiers JSON dans var/storage/controller-sessions ; ce stockage et les services sont configurés dans le document applicatif. Le cookie local est prévu pour HTTP de développement.
