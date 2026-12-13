@@ -67,7 +67,7 @@ if ($Profile['profile'] === 'cli') {
             $Response = (new Kernel($Root))->Handle(new Request('GET', '/', Query: ['lang' => $Locale]));
             $Check($Response->StatusCode === 200, 'Web homepage failed for ' . $Locale);
             $Check(str_contains($Response->Content, '<html lang="' . $Locale . '">'), 'Incorrect page locale');
-            $Check(str_contains($Response->Content, '/assets/styles/ender.css'), 'Asset URL missing');
+            $Check(preg_match('~href="/CSS/ender(?:\.[a-f0-9]{64})?\.css"~', $Response->Content) === 1, 'Asset URL missing');
         }
     }
     $Check((new Kernel($Root))->Handle(new Request('GET', '/missing-route'))->StatusCode === 404, 'Missing route is not 404');

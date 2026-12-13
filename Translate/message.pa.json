@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "ਇਲੈਕਟ੍ਰਿਕ",
+  "demo.navigation_label": "ਮੁੱਖ navigation",
+  "demo.nav_features": "ਕੰਟਰੋਲ",
+  "demo.nav_architecture": "ਇਤਿਹਾਸ",
+  "demo.hero_title": "ਇੱਕ ਨਵ ਵਿਕਾਸ ਲਈ",
+  "demo.hero_accent": "PHP ਫਾਰਮਵਰਕ",
+  "demo.hero_description": "ਵੈਬ ਐਪਲੀਕੇਸ਼ਨ, APIs, ਕੰਟਰੋਲ ਲਾਈਨ ਸੰਦ ਅਤੇ microservices ਲਈ ਇੱਕ ਮਦਦਦਾਰ ਅਤੇ ਵੱਖ ਵੱਖ-ਵੱਖ ਤਰੀਕੇ ਹੈ. Odyssey TE ਸਹਾਇਤਾ ਵੈਬ rendering ਨੂੰ ਡਿਫਟਵੇਅਰ ਦੇ ਤੌਰ ਤੇ.",
+  "demo.explore": "ਕਾਪੀਰਾਈਟ",
+  "demo.architecture": "ਸਾਡਾ Architecture",
+  "demo.default": "ਡਾਊਨਲੋਡ: Default",
+  "demo.features_title": "ਹਰ ਕਿਸਮ ਦੇ ਪ੍ਰਾਜੈਕਟ ਲਈ ਬਣਾਇਆ",
+  "demo.features_description": "ਆਧਾਰਿਤ ਸਮੱਗਰੀ ਹੈ, ਜੋ ਕਿ ਤੁਹਾਨੂੰ ਲੋੜ ਦੇ ਤੌਰ ਤੇ ਇੰਸਟਾਲ ਕਰਨ ਲਈ.",
+  "demo.architecture_title": "ਆਵਾਜਾਈ: ਆਵਾਜਾਈ: ਆਵਾਜਾਈ: ਆਵਾਜਾਈ",
+  "demo.architecture_description": "Ender ਸਹਾਇਤਾ ਅਤੇ Twig ਜ Symfony ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig ਜ Twig.",
+  "demo.code_greeting": "ਹਿੱਸਾ",
+  "demo.code_card": "ਕੰਟਰੋਲ ਕੰਟਰੋਲ",
+  "demo.card1_title": "ਵੈਬ ਐਪਲੀਕੇਸ਼ਨ",
+  "demo.card2_title": "APIs ਅਤੇ microservices",
+  "demo.card2_body": "HTTP routing, permissions, messaging ਅਤੇ optional transports.",
+  "demo.card3_title": "ਕੰਸੋਲ ਐਪਸ",
+  "demo.card3_body": "CLI ਕੰਟਰੋਲ, ਕੰਮ, ਯਾਤਰਾ ਅਤੇ ਆਵਾਜਾਈ ਵਾਰ."
+}

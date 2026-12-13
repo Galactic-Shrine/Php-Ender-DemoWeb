@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "Імператар дома",
+  "demo.navigation_label": "Асноўныя навігацыі",
+  "demo.nav_features": "Часткі",
+  "demo.nav_architecture": "Архітэктура",
+  "demo.hero_title": "Новае бачанне для",
+  "demo.hero_accent": "Прамысловы PHP Framework",
+  "demo.hero_description": "Модульная і незалежная рамка для вэб-аперацый, АПІ, інструментаў команднай лініі і мікросервісаў.",
+  "demo.explore": "Вызначыце компоненты",
+  "demo.architecture": "Наша архітэктура",
+  "demo.default": "Уступнае слова і пераклад",
+  "demo.features_title": "Заснаваны для кожнага роду праекта",
+  "demo.features_description": "Загрузіць незалежнае аб'екты, якія вы ўсталявалі, як трэба.",
+  "demo.architecture_title": "Вынікі пошуку - адкрытыя магчымасці.",
+  "demo.architecture_description": "Ender падтрымлівае свае компоненты без абавязковай сімфоніі або Twig залежнасці. Odyssey TE спраўляецца з вэб-рэндарам і працуе незалежна.",
+  "demo.code_greeting": "Прывітанне Эндэр",
+  "demo.code_card": "Ізоляцыйная частка",
+  "demo.card1_body": "Сцяг, компоненты, актывісты і старонкі, заснаваныя Odyssey TE.",
+  "demo.card2_title": "Мікросервісы і мікросервісы",
+  "demo.card2_body": "HTTP маршрутызацыя, дазволы, паведамленне і факультатыўныя перадачы.",
+  "demo.card3_title": "Загрузіць Console",
+  "demo.card3_body": "CLI каманды, працаўнікі, падзеі і незалежнае працоўны час."
+}

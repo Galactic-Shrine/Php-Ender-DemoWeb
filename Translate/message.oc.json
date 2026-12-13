@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "dins la casa",
+  "demo.navigation_label": "Primièra navegacion",
+  "demo.nav_architecture": "Arquitectura",
+  "demo.hero_title": "Una novèla vision per",
+  "demo.hero_accent": "Fòrça PHP.",
+  "demo.hero_description": "Un framework modular e independent per las aplicacions web, las APIs, las ferramentas de linha de comandament e los microservicis.",
+  "demo.explore": "Descobrir los components",
+  "demo.architecture": "Nostra arquitectura",
+  "demo.default": "Podèm èsser activats per default",
+  "demo.features_title": "Construit per tot tipe de projèctes",
+  "demo.features_description": "Components independents que s'instalèt coma necessari.",
+  "demo.architecture_title": "Fòrça independenta, las possibilitats obertas.",
+  "demo.architecture_description": "Ender mantengue sus pròvas components sense una dependéncia obligatòria de Symfony o Twig. Odyssey TE gestiona la renderatge web e trabalha independentament.",
+  "demo.code_greeting": "Lo còrs",
+  "demo.code_card": "Component isolat",
+  "demo.card1_title": "Aplicacions Web",
+  "demo.card1_body": "Layouts, components, actius e pàgines alimentadas per Odyssey TE.",
+  "demo.card2_title": "APIs e microservis",
+  "demo.card2_body": "Rutacion HTTP, permissions, missatges e transports opcionals.",
+  "demo.card3_title": "Consolacion d'aplicacions",
+  "demo.card3_body": "CLI comandas, trabalhadors, eveniments e temps de trabalh independent."
+}

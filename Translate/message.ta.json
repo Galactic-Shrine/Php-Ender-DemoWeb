@@ -1,0 +1,22 @@
+{
+  "demo.brand_home": "Ender வீடு",
+  "demo.navigation_label": "முகப்பு Navigation",
+  "demo.nav_features": "பகுதிகள்",
+  "demo.nav_architecture": "Architecture வடிவமைப்பு",
+  "demo.hero_title": "ஒரு புதிய பார்வை",
+  "demo.hero_accent": "PHP கட்டமைப்பு",
+  "demo.explore": "பகுதிகள் Explore components",
+  "demo.architecture": "நமது Architecture",
+  "demo.default": "Default மூலம் திறக்கப்பட்டது",
+  "demo.features_title": "ஒவ்வொரு வகையான திட்டங்களுக்கு உருவாக்கப்பட்டது",
+  "demo.features_description": "தேவையான அளவு நீங்கள் நிறுவப்பட்ட தனிப்பட்ட பொருட்கள்.",
+  "demo.architecture_title": "முகப்பு குறிச்சொற்கள் Open Opportunities",
+  "demo.architecture_description": "Ender தனது சொந்த பொருட்களை ஒரு தேவையான Symfony அல்லது Twig பொறுப்பு இல்லாமல் வைத்திருக்கிறது.Odyssey TE வலை ரென்டர் மற்றும் தனிப்பட்ட முறையில் வேலை செய்கிறது.",
+  "demo.code_greeting": "ஹலோ ஹலோ",
+  "demo.code_card": "Isolated பொருள்",
+  "demo.card1_title": "WEB பயன்பாடுகள்",
+  "demo.card2_title": "APIs மற்றும் மைக்ரோ சேவைகள்",
+  "demo.card2_body": "HTTP வழிமுறைகள், அனுமதிகள், செய்தி மற்றும் விருப்பமான போக்குவரத்து.",
+  "demo.card3_title": "Console பயன்பாடுகள்",
+  "demo.card3_body": "CLI கட்டளைகள், ஊழியர்கள், நிகழ்ச்சிகள் மற்றும் தனிப்பட்ட வேலை நேரம்."
+}

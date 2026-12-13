@@ -4,6 +4,7 @@
 .env.local
 .env.*.local
 /public/assets/
+/public/CSS/ender*.css
 
 # Repository hygiene added during retrospective Git initialization.
 /vendor/

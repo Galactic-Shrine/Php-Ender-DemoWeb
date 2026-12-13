@@ -223,16 +223,6 @@
         },
         {
             "type": "path",
-            "url": "../../Php-Ender-Plugins",
-            "options": {
-                "symlink": true,
-                "versions": {
-                    "ender/plugins": "0.1.0"
-                }
-            }
-        },
-        {
-            "type": "path",
             "url": "../../Php-Ender-RateLimiter",
             "options": {
                 "symlink": true,
@@ -413,6 +403,7 @@
     "scripts": {
         "test": "@php tests/smoke.php",
         "assets": "@php bin/console assets:install",
+        "assets-publish": "@php bin/console assets:publish",
         "config:init": "@php bin/console config:init --file=resources/configuration.initial.json --execute"
     },
     "require-dev": {

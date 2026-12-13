@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "വീട്ടിൽ",
+  "demo.navigation_label": "പ്രധാന Navigation",
+  "demo.nav_features": "കമ്പ്യൂട്ടർ",
+  "demo.hero_title": "ഒരു പുതിയ കാഴ്ച",
+  "demo.hero_accent": "PHP ഫേസ്ബുക്ക്",
+  "demo.hero_description": "Web applications, APIs, command-line tools and microservices.Odyssey TE വെബ് റൈൻഡർ ചെയ്യാൻ ശക്തമാണ്.",
+  "demo.explore": "വസ്തുക്കളെ കണ്ടെത്താൻ",
+  "demo.architecture": "ഞങ്ങളുടെ Architecture",
+  "demo.default": "ഡാഫോൾ ചെയ്യാം",
+  "demo.features_title": "ഓരോ പദ്ധതിയും ഓരോ പദ്ധതിയും",
+  "demo.features_description": "നിങ്ങൾക്ക് ആവശ്യമുള്ളതുപോലെ ഇൻസ്റ്റാൾ ചെയ്യാൻ കഴിയുന്ന സ്വതന്ത്ര ഉപകരണങ്ങൾ.",
+  "demo.architecture_title": "സ്വാതന്ത്ര്യപ്രവർത്തനം - Open Opportunities",
+  "demo.architecture_description": "Ender സ്വകാര്യ ഘടകങ്ങൾ ശക്തമായ Symfony അല്ലെങ്കിൽ Twig ശക്തമായ ഒരു ശക്തമല്ല.Odyssey TE വെബ് റൈൻഡർ ചെയ്യുന്നു, സ്വതന്ത്രമായി പ്രവർത്തിക്കുന്നു.",
+  "demo.code_greeting": "ഹലോ എൻഡർ",
+  "demo.code_card": "ഇസ്ലാമിക വിഭാഗം",
+  "demo.card1_title": "വെബ്സൈറ്റ് applications",
+  "demo.card1_body": "Odysey TE ന്റെ പ്രോത്സാഹിപ്പിച്ച വിഭാഗങ്ങൾ, വസ്തുക്കളും പേജുകൾ.",
+  "demo.card2_title": "APIs & മൈക്രോസ് സേവനം",
+  "demo.card2_body": "HTTP റേറ്റിംഗ്, അനുവദങ്ങൾ, സന്ദേശം, ഓർഡർ ട്രെയിൻ.",
+  "demo.card3_title": "console application ഉപകരണങ്ങൾ",
+  "demo.card3_body": "CLI ഓർഡറുകൾ, തൊഴിലാളികൾ, സംഭവങ്ങളും സ്വതന്ത്ര ഓർഡറുകൾ."
+}

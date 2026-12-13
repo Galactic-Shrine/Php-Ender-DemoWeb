@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "Inici més fi",
+  "demo.navigation_label": "Navegació principal",
+  "demo.nav_architecture": "Arquitectura",
+  "demo.hero_title": "Una nova visió per a",
+  "demo.hero_accent": "Entorns de treball en PHP.",
+  "demo.hero_description": "Un entorn modular i independent per a aplicacions web, API, eines de línia d' ordres i serveis de micros. Odysey TE per omissió.",
+  "demo.explore": "Exploreu components",
+  "demo.architecture": "La nostra arquitectura",
+  "demo.default": "habilitat per omissió",
+  "demo.features_title": "Construir per cada tipus de projecte",
+  "demo.features_description": "Components independents que instal·leu el que us calgui.",
+  "demo.architecture_title": "fundaments independents, obrir possibilitats.",
+  "demo.architecture_description": "En final manté els seus propis components sense una dependència obligatòria de Symfony o Twig. Odysse TE gestiona la representació web i treballa independentment.",
+  "demo.code_greeting": "Hola Fier",
+  "demo.code_card": "Component isolat",
+  "demo.card1_title": "Aplicacions webName",
+  "demo.card1_body": "Disposicions, components, actius i pàgines alimentats per Odyssey TE.",
+  "demo.card2_title": "API i microserves",
+  "demo.card2_body": "HTTP routing, permisos, missatgeria i transports opcionals.",
+  "demo.card3_title": "Aplicacions de consola",
+  "demo.card3_body": "Ordres de CLI, treballadors, esdeveniments i temps d' execució independent."
+}

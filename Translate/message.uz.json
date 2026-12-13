@@ -1,0 +1,23 @@
+{
+  "demo.navigation_label": "Navigacion",
+  "demo.nav_features": "Komponenti",
+  "demo.nav_architecture": "Arhitekturi",
+  "demo.hero_title": "Yeni bir vizion",
+  "demo.hero_accent": "PHP qadiqlar.",
+  "demo.hero_description": "Web aplikasyonlar, APIs, komando-line toollar, mikroservizlar için modular ve bağımsız bir çerçevir. Odyssey TE'nin web renderingni default.",
+  "demo.explore": "Komponentlar bilan",
+  "demo.architecture": "Bizim arhitekturi",
+  "demo.default": "Default-da aktivizadi",
+  "demo.features_title": "Bütün projektlar için inşaat",
+  "demo.features_description": "Bağımsız komponenti, va va va'qlar.",
+  "demo.architecture_title": "Bağımsız fondlar. Open possibilities.",
+  "demo.architecture_description": "Ender, sin-komponentlar o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz o‘",
+  "demo.code_greeting": "Tadiqlar",
+  "demo.code_card": "Isolata komponenti",
+  "demo.card1_title": "Web aplikasyonlar",
+  "demo.card1_body": "Layouts, komponenti, aktivatlar və sayatlar Odyssey TE-dan qaytadi.",
+  "demo.card2_title": "APIs və mikroservisi",
+  "demo.card2_body": "HTTP routing, izinlar, mesajlaşma və seçkin transportlar.",
+  "demo.card3_title": "Konsola aplikasyonlar",
+  "demo.card3_body": "CLI komandlar, aktivlar, aktivlar və bağımsız çalışma saatlar."
+}

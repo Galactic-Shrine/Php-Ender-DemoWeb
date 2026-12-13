@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "Yadda Home",
+  "demo.navigation_label": "Ƙungiyar Navigation",
+  "demo.nav_features": "Ƙarin",
+  "demo.nav_architecture": "Ƙungiyar",
+  "demo.hero_title": "Ƙungiyar Ƙungiyar Ƙungiyar",
+  "demo.hero_description": "A modular da kuma abokan ciniki for web applications, APIs, command-line na'urorin da microservices. Odyssey TE iya web rendering a kan daidaici.",
+  "demo.explore": "Kayan da components",
+  "demo.architecture": "Ƙungiyar Our Architecture",
+  "demo.default": "Ƙungiyar Ƙungiyar",
+  "demo.features_title": "Ƙungiyar a cikin wani wani wani wani project",
+  "demo.features_description": "Independ components da za a iya ƙarfin kamar yadda za a iya.",
+  "demo.architecture_title": "Sa'an aiki. Open possibilities.",
+  "demo.architecture_description": "Ender yana da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da da.",
+  "demo.code_greeting": "Sauke",
+  "demo.code_card": "Ƙungiyar Ƙungiyar",
+  "demo.card1_title": "Web tafiya",
+  "demo.card1_body": "Layouts, components, kayayyakin da sayar da Odyssey TE.",
+  "demo.card2_title": "APIs da microservices",
+  "demo.card2_body": "HTTP Routing, permissions, messaging da kuma sauri tafiya.",
+  "demo.card3_title": "Sauke da console",
+  "demo.card3_body": "CLI dace, dace, dace, dace da kuma dace dace."
+}

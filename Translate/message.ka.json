@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "Ender სახლში",
+  "demo.navigation_label": "მთავარი Navigation",
+  "demo.nav_features": "მოწყობილობები",
+  "demo.hero_title": "New Vision-ის გამოყენებით",
+  "demo.hero_accent": "PHP ფუნქციონირება.",
+  "demo.hero_description": "A modular and independent framework for web applications, APIs, command-line tools and microservices. Odyssey TE power web rendering by default. (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (",
+  "demo.explore": "გამოცდილება ფუნქციონირების",
+  "demo.architecture": "ჩვენს ტრანსპორტის",
+  "demo.default": "Under მისი სასაქონლო ნიშნის მუშაობა",
+  "demo.features_title": "გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა",
+  "demo.features_description": "გამოგზავნილია: 16 May 2018, 14:44 #517417 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა",
+  "demo.architecture_title": "ადიიიიიიიიიი რაააააააააააააააააააააააააააააააააააააააა",
+  "demo.architecture_description": "Ender განახორციელებს საკუთარი საფუძვლები, რომლებიც არ არსებობს ბრალდებული Symfony ან Twig. Odyssey TE განახორციელებს web rendering და მუშაობს თავისუფალი.",
+  "demo.code_greeting": "გადმოწერე",
+  "demo.code_card": "Isolated მოწყობილობები",
+  "demo.card1_title": "WEB პროგრამები",
+  "demo.card1_body": "Layouts, components, assets and pages powered by Odyssey TE (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)",
+  "demo.card2_title": "APIs და microservices",
+  "demo.card2_body": "HTTP routing, permissions, messaging და optional transports.",
+  "demo.card3_title": "Console მოწყობილობები",
+  "demo.card3_body": "CLI მოწყობილობები, მუშაობები, მოწყობილობები და უსაფრთხო მუშაობა."
+}

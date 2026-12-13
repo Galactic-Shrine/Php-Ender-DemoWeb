@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "Pàirt",
+  "demo.navigation_label": "Gàidhlig · Navigation.",
+  "demo.nav_features": "Pàirt",
+  "demo.nav_architecture": "Pàirt",
+  "demo.hero_title": "Tha an new view.",
+  "demo.hero_accent": "Gàidhlig · PHP Frameworks.",
+  "demo.hero_description": "A modular and independent framework for web applications, APIs, command-line tools and microservices. Odyssey TE fuite web rendering by default.",
+  "demo.explore": "Gàidhlig · Components.",
+  "demo.architecture": "Gàidhlig · Architecture.",
+  "demo.default": "Gàidhlig · default.",
+  "demo.features_title": "Tha mi a dèanamh an all project.",
+  "demo.features_description": "Tha mi a tha thu fìor mu dàimh, fìor mu dàimh.",
+  "demo.architecture_title": "Tha mi a dèanamh. open possibilities.",
+  "demo.architecture_description": "Ender tha sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin sin.",
+  "demo.code_greeting": "Pàirt",
+  "demo.code_card": "Pàirt Isolated",
+  "demo.card1_title": "Pàirt Web",
+  "demo.card2_title": "Pàirt an microservices",
+  "demo.card2_body": "HTTP routing, permissions, messaging and optional transport.",
+  "demo.card3_title": "Pàirt an Applications",
+  "demo.card3_body": "CLI gu comandoas, òdin, òdin, òdin, òdin, òdin, òdin."
+}

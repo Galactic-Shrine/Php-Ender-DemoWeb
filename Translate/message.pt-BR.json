@@ -1,0 +1,23 @@
+{
+  "demo.navigation_label": "Navegação principal.",
+  "demo.nav_features": "Componentes",
+  "demo.nav_architecture": "Arquitetura",
+  "demo.hero_title": "Uma nova visão para",
+  "demo.hero_accent": "Frameworks PHP.",
+  "demo.hero_description": "Um framework modular e independente para aplicações web, APIs, ferramentas de linha de comando e microservices.",
+  "demo.explore": "Explore os componentes",
+  "demo.architecture": "Nossa arquitetura",
+  "demo.default": "habilitado por padrão",
+  "demo.features_title": "Construído para todo tipo de projeto.",
+  "demo.features_description": "Componentes independentes que você instala conforme necessário.",
+  "demo.architecture_title": "Fundações independentes, possibilidades abertas.",
+  "demo.architecture_description": "Ender mantém seus próprios componentes sem uma dependência obrigatória de Symfony ou Twig.",
+  "demo.code_greeting": "Olá Ender.",
+  "demo.code_card": "Componente isolado.",
+  "demo.card1_title": "Aplicações Web",
+  "demo.card1_body": "Layouts, componentes, ativos e páginas alimentadas por Odyssey TE.",
+  "demo.card2_title": "APIs e microserviços",
+  "demo.card2_body": "Roteamento HTTP, permissões, mensagens e transportes opcionais.",
+  "demo.card3_title": "Aplicações de console",
+  "demo.card3_body": "Comandos CLI, trabalhadores, eventos e tempo de execução independente."
+}

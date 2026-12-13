@@ -1,0 +1,23 @@
+{
+  "demo.brand_home": "ගෙදරින්",
+  "demo.navigation_label": "ප් රධාන Navigation",
+  "demo.nav_features": "පරිශීලකයන්",
+  "demo.nav_architecture": "පර්යේෂණ",
+  "demo.hero_title": "අලුත් දර්ශනය සඳහා",
+  "demo.hero_accent": "PHP ප්රමාණ",
+  "demo.hero_description": "Web applications, APIs, command-line tools and microservices සඳහා modular and independent framework.Odyssey TE පෞද්ගලිකව web rendering ලබා දෙයි.",
+  "demo.explore": "පරිශීලකයන් හොයාගන්න",
+  "demo.architecture": "අපේ පර්යේෂණ",
+  "demo.default": "ආකර්ෂණීය ලෙස හැටියට",
+  "demo.features_title": "ඕනෑම ව් යාපෘතියකට හදන",
+  "demo.features_description": "ඔබ අවශ් ය ලෙස ස්ථාපනය කරන ස්වාධීන කොටස්.",
+  "demo.architecture_title": "නිදහසේ නිදහසේ නිදහසේ නිදහසේ නිදහසේ නිදහසේ නිදහස",
+  "demo.architecture_description": "Ender තම ස්වභාවික ප්රතිඵලයක් නොකළේ Symfony හෝ Twig ප්රතිඵලයක් නොකළේ. Odyssey TE අන්තර්ජාල ප්රතිඵල සහ ස්වභාවිකව වැඩ කරයි.",
+  "demo.code_greeting": "සුබ අංකය",
+  "demo.code_card": "තනි කොටසක්",
+  "demo.card1_body": "Odysey TE විසින් ප්රවේශ කරන ලැයිස්තුව, ප්රවේශයන්, ආදායම් සහ පිටුව.",
+  "demo.card2_title": "APIs සහ microservices",
+  "demo.card2_body": "HTTP මාර්ගෝපදේශ, අවසර, පණිවිඩය සහ විකල්ප ප්රවාහන.",
+  "demo.card3_title": "පරිශීලක භාවිතය",
+  "demo.card3_body": "CLI නියෝජිතයන්, සේවකයන්, සිදුවීම් සහ ස්වාධීන ක් රියාවලිය."
+}

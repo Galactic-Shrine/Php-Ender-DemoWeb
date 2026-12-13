@@ -34,6 +34,7 @@ Les quatre backends MySQL, SQLite, JSON et YAML sont disponibles. Le backend SQL
 ## Serveur local
 
     php bin/console assets:install
+    php bin/console assets:publish
     php -S 127.0.0.1:8080 -t public
 
 ## Vérification et organisation
